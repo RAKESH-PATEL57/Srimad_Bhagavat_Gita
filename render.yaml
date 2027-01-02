@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: bhagavad-gita-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGO_DB_NAME
+        value: bhagavad_gita_db
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: AUDIO_CACHE_DIR
+        value: ./audio_cache

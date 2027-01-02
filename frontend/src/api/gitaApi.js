@@ -1,4 +1,5 @@
-const BASE = "/api";
+// Local dev uses the Vite proxy ("/api"); production uses VITE_API_URL.
+const BASE = (import.meta.env.VITE_API_URL || "/api").replace(/\/+$/, "");
 
 export async function fetchChapters() {
   const res = await fetch(`${BASE}/chapters`);

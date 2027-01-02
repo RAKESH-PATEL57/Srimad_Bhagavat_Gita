@@ -1,9 +1,4 @@
-// MANUAL SETTING: paste your deployed Render backend URL here, keeping /api at the end.
-// Example: const BACKEND_URL = "https://bhagavad-gita-api.onrender.com/api";
-// Leave it empty to use the local Vite proxy (http://localhost:8000).
-const BACKEND_URL = "";
-
-const BASE = BACKEND_URL || "/api";
+const BASE = import.meta.env.VITE_API_BASE;
 
 export async function fetchChapters() {
   const res = await fetch(`${BASE}/chapters`);

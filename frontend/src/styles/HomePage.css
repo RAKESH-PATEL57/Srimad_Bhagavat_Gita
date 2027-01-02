@@ -140,11 +140,12 @@
 
 .section-heading {
   font-family: var(--font-serif);
-  font-size: 1.7rem;
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
   font-weight: 700;
   color: #ffffff;
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
@@ -169,8 +170,8 @@
 
 .search-input-wrap {
   position: relative;
-  flex: 1;
-  min-width: 220px;
+  flex: 1 1 220px;
+  min-width: 0;
 }
 
 .search-icon {
@@ -290,12 +291,123 @@
   }
 }
 
+@media (max-width: 700px) {
+  .home-page {
+    padding: 24px 0 40px;
+    gap: 28px;
+  }
+
+  .hero-banner {
+    padding: 34px 26px;
+  }
+
+  .search-panel {
+    padding: 16px;
+  }
+}
+
 @media (max-width: 620px) {
   .chapters-grid {
     grid-template-columns: 1fr;
   }
+
   .hero-banner {
-    padding: 30px 22px;
+    padding: 28px 20px;
+    border-radius: var(--radius-lg);
+  }
+
+  .hero-banner::after {
+    right: 10px;
+    font-size: 7rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.5rem, 7vw, 1.95rem);
+  }
+
+  .hero-desc {
+    font-size: 0.95rem;
+  }
+
+  .topic-chips {
+    gap: 6px;
+  }
+}
+
+@media (max-width: 560px) {
+  .search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input-wrap {
+    flex: none;
+    width: 100%;
+  }
+
+  .search-form .btn-primary,
+  .search-form .btn-ghost {
+    width: 100%;
+  }
+
+  .search-input {
+    font-size: 16px;
+  }
+
+  .chapter-card {
+    padding: 18px;
+  }
+
+  .search-panel {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-page {
+    padding: 18px 0 32px;
+    gap: 24px;
+  }
+
+  .hero-banner {
+    padding: 24px 18px;
+  }
+
+  .hero-pill {
+    align-self: stretch;
+    padding: 5px 10px;
+    font-size: 0.72rem;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 1.42rem;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-hero-primary,
+  .btn-hero-secondary {
+    justify-content: center;
+    width: 100%;
+    padding: 11px 18px;
+  }
+
+  .section-heading {
+    font-size: 1.28rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-banner::after {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 1.3rem;
   }
 }
 

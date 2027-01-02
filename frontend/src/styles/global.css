@@ -24,6 +24,17 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+p,
+a,
+span,
+button {
+  overflow-wrap: break-word;
 }
 
 a {
@@ -111,4 +122,27 @@ select {
 
 .fade-in {
   animation: fadeInUp 0.35s var(--transition) both;
+}
+
+@media (max-width: 640px) {
+  .container,
+  .container-narrow {
+    padding: 0 16px;
+  }
+
+  .app-footer {
+    margin-top: 40px;
+    padding: 22px 16px;
+    font-size: 0.8rem;
+  }
+
+  .loading-state,
+  .empty-state {
+    padding: 24px 16px;
+  }
+
+  .error-banner {
+    padding: 12px 14px;
+    font-size: 0.88rem;
+  }
 }

@@ -178,6 +178,42 @@
 
 @media (max-width: 600px) {
   .verse-card {
-    padding: 18px;
+    padding: 18px 16px;
+    gap: 14px;
+    border-radius: var(--radius-md);
+  }
+
+  .verse-header {
+    align-items: flex-start;
+  }
+
+  .sanskrit-box {
+    padding: 16px 14px;
+  }
+
+  .sanskrit-devanagari {
+    font-size: calc(1.1rem * var(--font-scale));
+    line-height: 1.8;
+  }
+
+  .explanation-body {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  .verse-actions {
+    width: 100%;
+  }
+
+  .verse-actions .audio-btn,
+  .verse-actions .icon-action-btn {
+    flex: 1 1 auto;
+    justify-content: center;
+    min-height: 36px;
+  }
+
+  .explanation-bar .audio-btn {
+    min-height: 36px;
   }
 }

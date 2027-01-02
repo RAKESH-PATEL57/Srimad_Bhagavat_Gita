@@ -149,3 +149,62 @@
   border-color: var(--accent-orchid);
   color: #ffffff;
 }
+
+@media (max-width: 640px) {
+  .chapter-page {
+    padding: 20px 0 40px;
+    gap: 18px;
+  }
+
+  .chapter-hero-card {
+    padding: 20px 18px;
+    border-radius: var(--radius-md);
+  }
+
+  .chapter-hero-meta {
+    align-items: flex-start;
+  }
+
+  .chapter-sanskrit-subtitle {
+    font-size: 0.88rem;
+  }
+
+  .colophon-card {
+    padding: 18px 16px;
+  }
+
+  .jump-select {
+    max-width: 100%;
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .chapter-top-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .back-link {
+    justify-content: center;
+  }
+
+  .jump-select {
+    width: 100%;
+  }
+
+  .chapter-pager {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .chapter-pager > span {
+    display: none;
+  }
+
+  .pager-btn {
+    justify-content: center;
+    text-align: center;
+  }
+}

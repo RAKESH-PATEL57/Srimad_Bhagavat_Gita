@@ -52,7 +52,7 @@ export default function Navbar({ lang, setLang, fontScale, setFontScale }) {
 
           <div className="nav-controls">
             <div className="font-control" title="Adjust text size">
-              <button
+              {/* <button
                 type="button"
                 className="font-btn"
                 onClick={decreaseFont}
@@ -67,7 +67,7 @@ export default function Navbar({ lang, setLang, fontScale, setFontScale }) {
                 aria-label="Increase text size"
               >
                 A+
-              </button>
+              </button> */}
             </div>
             <div
               className="lang-switch"
